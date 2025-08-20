@@ -1,0 +1,1 @@
+console.log('Dolphin Solana multi-page site loaded');

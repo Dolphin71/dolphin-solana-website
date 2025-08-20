@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'>
+<rect rx='20' width='160' height='160' fill='#7c4dff'/>
+<g transform='translate(16,24)'>
+ <ellipse cx='64' cy='56' rx='60' ry='36' fill='#96d8ff'/>
+ <circle cx='110' cy='56' r='12' fill='#00e0ff'/>
+ <path d='M104 72 Q128 84 136 100 Q120 90 108 84 Z' fill='#96d8ff'/>
+ <path d='M44 56 Q28 40 12 32 Q26 52 40 70 Z' fill='#96d8ff'/>
+ <circle cx='56' cy='48' r='5' fill='#0b1020'/>
+</g>
+</svg>
